@@ -3,332 +3,157 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rytham - Developer Portfolio</title>
+    <title>Rytham Dawar | Software Engineer at IBM</title>
+    <meta name="description" content="Rytham Dawar is a Software Engineer at IBM and a 2026 UC Davis graduate in Computer Science and Statistics." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-
-      body {
-        background-color: rgb(0, 0, 33);
-        color: white;
-        font-family: "Poppins", sans-serif;
-      }
-
-      nav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        background-color: rgb(18, 18, 33);
-        padding: 0 20px;
-        height: 80px;
-      }
-
-      .left {
-        font-size: 1.5rem;
-      }
-
-      .right ul {
-        display: flex;
-        list-style: none;
-      }
-
-      .right ul li {
-        margin: 0 10px;
-      }
-
-      .right ul li a {
-        text-decoration: none;
-        color: white;
-        transition: color 0.3s, font-size 0.3s;
-      }
-
-      .right ul li a:hover {
-        color: rgb(183, 162, 162);
-        font-size: 1.04rem;
-      }
-
-      .firstSection {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        margin: 100px 0;
-      }
-
-      .firstSection > div {
-        width: 90%;
-        max-width: 1200px;
-        text-align: center;
-      }
-
-      .leftSection {
-        font-size: 2.5rem;
-        margin-bottom: 20px;
-      }
-
-      .leftSection .buttons {
-        padding: 50px 0;
-      }
-
-      .leftSection .btn {
-        padding: 12px 20px;
-        background: #1e2167;
-        color: white;
-        border: 2px solid white;
-        border-radius: 6px;
-        font-size: 20px;
-        cursor: pointer;
-        margin: 5px;
-      }
-
-      .rightSection img {
-        width: 100%;
-        max-width: 500px;
-        height: auto;
-      }
-
-      .purple {
-        color: blueviolet;
-      }
-
-      .roleTitle {
-        color: rgb(190, 133, 27);
-      }
-
-      #element {
-        color: orange;
-      }
-
-      main hr {
-        border: 0;
-        height: 1.2px;
-        margin: 40px auto;
-        background: #9c97f1;
-        max-width: 90%;
-      }
-
-      .secondSection {
-        max-width: 80vw;
-        margin: auto;
-        height: auto;
-        padding: 20px;
-      }
-
-      .secondSection h1 {
-        font-size: 1.7rem;
-        text-align: center;
-        margin-bottom: 20px;
-      }
-
-      .text-gray {
-        color: gray;
-        display: block;
-        text-align: center;
-        margin-bottom: 20px;
-      }
-
-      .secondSection .box {
-        display: flex;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        background: white;
-        padding: 10px 0;
-      }
-
-      .secondSection .vertical {
-        flex: 1;
-        min-width: 150px;
-        margin: 0 20px;
-        text-align: center;
-      }
-
-      .image-top {
-        width: 23px;
-        margin-bottom: 10px;
-      }
-
-      .vertical-title, .vertical-desc {
-        color: gray;
-      }
-
-      .vertical-title {
-        font-weight: bold;
-        margin-bottom: 5px;
-      }
-
-      footer {
-        background-color: rgb(18, 18, 33);
-        padding: 20px;
-      }
-
-      .footer {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .footer .rights {
-        text-align: center;
-        color: gray;
-      }
-
-      .company {
-        color: rgb(190, 133, 27);
-      }
-
-      @media (max-width: 768px) {
-        nav {
-          flex-direction: column;
-          height: auto;
-          padding: 10px;
-        }
-
-        .right ul {
-          flex-direction: column;
-          padding: 10px 0;
-        }
-
-        .right ul li {
-          margin: 10px 0;
-        }
-
-        .firstSection {
-          margin: 50px 0;
-        }
-
-        .leftSection {
-          font-size: 2rem;
-        }
-
-        .secondSection {
-          max-width: 90vw;
-          padding: 10px;
-        }
-
-        .secondSection .box {
-          flex-direction: column;
-        }
-
-        .secondSection .vertical {
-          margin: 10px 0;
-        }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
 
   <body>
-    <header>
-      <nav>
-        <div class="left">Rytham's Portfolio</div>
-        <div class="right">
-          <ul>
-            <li><a href="index.html"> Home </a></li>
-            <li><a href="about.html"> About </a></li>
-            <li><a href="mailto:Rythamdawar30@Gmail.com"> Contact Me </a></li>
-          </ul>
-        </div>
-      </nav>
-    </header>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-name" href="index.html">Rytham Dawar</a>
+      <ul>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
 
     <main>
-      <section class="firstSection">
-        <div class="leftSection">
-          Hi! My name is <span class="purple"> Rytham.</span>
-          <div>and I am an aspiring</div>
-          <span id="element"></span>
-
+      <section class="hero">
+        <canvas id="boids" aria-hidden="true"></canvas>
+        <div class="hero-text">
+          <h1>
+            Hi! My name is <span class="name">Rytham</span> and I am a
+            <span class="sr-only">Software Engineer at IBM.</span>
+            <span class="typed-line" aria-hidden="true"><span data-lines='["Software Engineer @ IBM", "UC Davis &#39;26 graduate", "Full Stack Developer"]'>Software Engineer @ IBM</span><span class="caret"></span></span>
+          </h1>
+          <p class="hero-now">I work on AI agents, MCP servers and context engineering. I’ve been full time at IBM since July 2026, after graduating from UC Davis in June 2026 with a double major in Computer Science and Statistics.</p>
           <div class="buttons">
-            <a href="resume.pdf" download>
-              <button class="btn">Download Resume</button>
-            </a>
-            <a href="https://github.com/Rytham1">
-              <button class="btn">Visit Github</button>
-            </a>
-          </div>
-        </div>
-
-        <div class="rightSection">
-          <img src="hs.png" alt="temp" />
-        </div>
-      </section>
-
-      <hr />
-
-      <section class="secondSection">
-        <span class="text-gray"> What I've done</span>
-        <h1>Experience</h1>
-
-        <div class="box">
-          <div class="vertical">
-            <img class="image-top" src="developer.png" alt="" />
-            <div class="vertical-title">
-              <div class="company">Capital One</div>
-              <div>Tech Fellowship (Jun 2023 - Aug 2023)</div>
-            </div>
-          </div>
-
-          <div class="vertical">
-            <img class="image-top" src="developer.png" alt="" />
-            <div class="vertical-title">
-              <div class="company">BTB Studio</div>
-              <div>SWE Intern (Jun 2023 - Sep 2023)</div>
-            </div>
-          </div>
-
-          <div class="vertical">
-            <img class="image-top" src="developer.png" alt="" />
-            <div class="vertical-title">
-              <div class="company">CodeLabs</div>
-              <div>Full-Stack Intern (Oct 2023 - Jun 2024)</div>
-            </div>
-          </div>
-
-          <div class="vertical">
-            <img class="image-top" src="developer.png" alt="" />
-            <div class="vertical-title">
-              <div class="company">IBM</div>
-              <div>Accelerate Software Track (Jun 2024 - Aug 2024)</div>
-            </div>
-          </div>
-
-          <div class="vertical">
-            <img class="image-top" src="developer.png" alt="" />
-            <div class="vertical-title">
-              <div class="company">Bloxwater (Roblox)</div>
-              <div>Script Developer (Jun 2023 - Present)</div>
-            </div>
+            <a class="btn primary" href="#experience">See my experience</a>
+            <a class="btn" href="resume.pdf" download>Download resume</a>
           </div>
         </div>
       </section>
 
-      <hr />
+      <section class="section" id="experience">
+        <div class="section-head">
+          <h2 class="type-in">Experience</h2>
+          <p>From intern to full time at IBM, with stops in AI, games and mobile apps.</p>
+        </div>
+        <div>
+          <article class="job current">
+            <picture>
+              <source srcset="ibm-still.png" media="(prefers-reduced-motion: reduce)" />
+              <img class="ibm-gif" src="ibm.gif" alt="IBM’s eye, bee and M logo" width="513" height="328" />
+            </picture>
+            <h3>IBM</h3>
+            <div class="role now"><strong>Software Engineer</strong><span>Jul 2026 – Present</span></div>
+            <p class="focus">Full time, working on AI agents, MCP servers and context engineering.</p>
+            <p>I build MCP servers and the agents that use them, test our product by deploying it on OpenShift (OCP), and automate workflows.</p>
+            <div class="earlier">
+              <div class="role"><strong>Software Engineering Intern</strong><span>Jan 2025 – Jun 2026</span></div>
+              <p>Built Python MCP tools that sped up document work by 60%, and a React uploader that cut a 3-minute job to 15 seconds. Extended twice while I finished at UC Davis.</p>
+              <div class="role"><strong>Accelerate Software Track</strong><span>Jun 2024 – Aug 2024</span></div>
+            </div>
+          </article>
+          <article class="job">
+            <h3>Meta</h3>
+            <div class="role"><strong>AI Studio Fellow</strong><span>Jun 2025 – Jun 2026</span></div>
+            <p>Fine-tuned BERT to detect bias in Reddit comments, on a team guided by Meta researchers through Break Through Tech. Earned a Cornell Tech machine learning certificate along the way.</p>
+          </article>
+          <article class="job">
+            <h3>Distyl AI</h3>
+            <div class="role"><strong>Software Engineering Intern</strong><span>Oct 2024 – Dec 2024</span></div>
+            <p>Built 12+ REST APIs in Python, added row-level versioning for compliance reviews, and connected GPT-4o with prompts tailored to each client.</p>
+          </article>
+          <article class="job">
+            <h3>Bloxwater (Roblox)</h3>
+            <div class="role"><strong>Script Developer</strong><span>Started Jun 2023</span></div>
+            <p>Helped build a ticket console that resolves issues for 1,500+ users, and used the Boids algorithm to send sharks after players, which raised active engagement by 18%.</p>
+          </article>
+          <article class="job">
+            <h3>CodeLabs</h3>
+            <div class="role"><strong>Full-Stack Intern</strong><span>Oct 2023 – Jun 2024</span></div>
+            <p>Built TypeScript pages, Google sign-in and Express routes for a dining commons app serving 9,000+ UC Davis students.</p>
+          </article>
+          <article class="job">
+            <h3>Beyond The Box Studio</h3>
+            <div class="role"><strong>Software Engineering Intern</strong><span>Jun 2023 – Sep 2023</span></div>
+            <p>Helped the CTO design the architecture for a live streaming platform, and built Flutter pages for a client’s mobile app.</p>
+          </article>
+          <article class="job">
+            <h3>Capital One</h3>
+            <div class="role"><strong>Tech Fellowship</strong><span>Jun 2023 – Aug 2023</span></div>
+            <p>Won Best Project for a command-line app presented to Capital One leadership, out of 70+ students.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-head">
+          <h2 class="type-in">Projects</h2>
+          <p>Things I’ve built, on my own and with teams.</p>
+        </div>
+        <div>
+          <article class="project">
+            <h3><a href="https://chromewebstore.google.com/detail/canvas-socratic-tutor/cgommoafjklagcmoddbagemedllhkpff">Canvas Socratic Tutor</a></h3>
+            <p>A Chrome extension I built and launched on the Chrome Web Store. It sits beside your Canvas lecture video, reads the transcript, and answers your questions with guiding questions based on what your professor said.</p>
+            <div class="links"><a href="https://chromewebstore.google.com/detail/canvas-socratic-tutor/cgommoafjklagcmoddbagemedllhkpff">Get it on the Chrome Web Store</a></div>
+          </article>
+          <article class="project">
+            <h3><a href="https://rythamdawar.itch.io/simulacrum">Simulacrum</a></h3>
+            <p>A top-down roguelike shooter where you fight off endless waves of enemies and fuse any two guns into a new hybrid. Built in Godot with a team of six.</p>
+            <div class="links"><a href="https://rythamdawar.itch.io/simulacrum">Play it in your browser</a></div>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/Rytham1/Meta-NLP-Bias">Finding bias with language models</a></h3>
+            <p>A fine-tuned BERT model that flags bias around gender, race, religion and orientation. Built with a team and Meta researchers.</p>
+            <div class="links"><a href="https://nlp-bias-detection.vercel.app/">Try the demo</a><a href="https://github.com/Rytham1/Meta-NLP-Bias">View the code</a></div>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/Rytham1/multi-agent-housing-search">Multi-agent housing search</a></h3>
+            <p>AI agents that talk through what a Davis student needs, then search and filter listings to match. FastAPI and React.</p>
+            <div class="links"><a href="https://github.com/Rytham1/multi-agent-housing-search">View the code</a></div>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/Rytham1/song-popularity-predictor">Song popularity predictor</a></h3>
+            <p>Predicts whether a song will be a hit from its Spotify audio features, trained on about 32,000 tracks.</p>
+            <div class="links"><a href="https://github.com/Rytham1/song-popularity-predictor">View the code</a></div>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/Rytham1/BasketballGame">Controllerless basketball</a></h3>
+            <p>A Python game where you shoot by clenching your jaw, read from an EEG headset. Presented at UCLA to 300+ people.</p>
+            <div class="links"><a href="https://github.com/Rytham1/BasketballGame">View the code</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <img class="portrait" src="portrait.jpg" alt="Rytham Dawar" width="740" height="925" loading="lazy" />
+        <div class="prose">
+          <h2 class="type-in">About me</h2>
+          <p class="lead" style="margin-top: 20px">I started coding freshman year of college. Three internships and two hackathon wins later, I’m a full-time Software Engineer at IBM in the Bay Area.</p>
+          <p>Off the clock, I’m into investing and finance, badminton and pickleball, guitar, and video games.</p>
+          <p><a class="text-link" href="about.html">Read more about me</a></p>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <div class="footer">
-        <div class="rights">
-          Copyright &#169; www.rytham.com | All rights reserved
+    <footer id="contact">
+      <div class="footer-inner">
+        <h2 class="type-in">Say hello.</h2>
+        <div class="buttons">
+          <a class="btn primary" href="mailto:Rythamdawar30@Gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/rythamdawar/">LinkedIn</a>
+          <a class="btn" href="https://github.com/Rytham1">GitHub</a>
         </div>
+        <p class="copy">&copy; 2026 Rytham Dawar</p>
       </div>
     </footer>
-
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script>
-      var typed = new Typed("#element", {
-        strings: [
-          "Rising Junior @ UC Davis",
-          "and Aspiring Full Stack Developer",
-        ],
-        typeSpeed: 50,
-      });
-    </script>
   </body>
 </html>
